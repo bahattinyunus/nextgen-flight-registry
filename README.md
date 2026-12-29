@@ -4,9 +4,6 @@
 
 # NextGen-Flight-Registry ✈️🚀
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 <div align="center">
 
 ![Status](https://img.shields.io/badge/Status-Active_Development-success?style=for-the-badge&logo=git)
